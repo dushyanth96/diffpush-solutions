@@ -1,14 +1,17 @@
 {
   "stats": {
-    "totalSolved": 5,
-    "diffScore": 2520,
+    "totalSolved": 6,
+    "diffScore": 2830,
     "currentStreak": 3,
-    "lastActiveDate": "2026-10-03"
+    "lastActiveDate": "2026-12-01"
   },
   "solvedMap": {
     "largest-element-in-array": {
-      "solvedAt": 1791455807354,
-      "runtimeMs": 2
+      "solvedAt": 1790351394331,
+      "manual": true,
+      "runtimeMs": 2,
+      "time": "O(n)",
+      "space": "O(1)"
     },
     "second-largest-element-in-array": {
       "solvedAt": 1790438446014,
@@ -27,13 +30,20 @@
       "space": "O(1)"
     },
     "check-if-array-is-sorted-and-rotated": {
-      "solvedAt": 1791005761704,
+      "solvedAt": 1798106936388,
       "runtimeMs": 2
+    },
+    "remove-duplicates-from-sorted-array": {
+      "solvedAt": 1796118959988,
+      "runtimeMs": 1,
+      "time": "O(n)",
+      "space": "O(1)"
     }
   },
   "starredIds": [],
   "reviewQueue": [
-    "find-x-in-sorted-array"
+    "find-x-in-sorted-array",
+    "remove-duplicates-from-sorted-array"
   ],
   "boxState": {},
   "achievements": [],
