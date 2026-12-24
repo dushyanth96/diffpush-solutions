@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalSolved": 7,
-    "diffScore": 3140,
+    "totalSolved": 8,
+    "diffScore": 3470,
     "currentStreak": 3,
     "lastActiveDate": "2026-12-24"
   },
@@ -42,11 +42,16 @@
     "rotate-array-left-by-1place": {
       "solvedAt": 1798107191535,
       "runtimeMs": 3
+    },
+    "move-0-s-to-end": {
+      "solvedAt": 1798110616289,
+      "runtimeMs": 3
     }
   },
   "starredIds": [],
   "reviewQueue": [
     "find-x-in-sorted-array",
+    "move-0-s-to-end",
     "remove-duplicates-from-sorted-array",
     "rotate-array-left-by-1place"
   ],
