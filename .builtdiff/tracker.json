@@ -1,9 +1,9 @@
 {
   "stats": {
-    "totalSolved": 8,
-    "diffScore": 3470,
+    "totalSolved": 9,
+    "diffScore": 3780,
     "currentStreak": 3,
-    "lastActiveDate": "2026-12-24"
+    "lastActiveDate": "2026-12-27"
   },
   "solvedMap": {
     "largest-element-in-array": {
@@ -40,17 +40,24 @@
       "space": "O(1)"
     },
     "rotate-array-left-by-1place": {
-      "solvedAt": 1798107191535,
-      "runtimeMs": 3
+      "solvedAt": 1798107185610,
+      "runtimeMs": 3,
+      "time": "O(n)",
+      "space": "O(1)"
     },
     "move-0-s-to-end": {
       "solvedAt": 1798110616289,
       "runtimeMs": 3
+    },
+    "linear-search": {
+      "solvedAt": 1798374390466,
+      "runtimeMs": 2
     }
   },
   "starredIds": [],
   "reviewQueue": [
     "find-x-in-sorted-array",
+    "linear-search",
     "move-0-s-to-end",
     "remove-duplicates-from-sorted-array",
     "rotate-array-left-by-1place"
