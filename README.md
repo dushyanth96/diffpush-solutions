@@ -6,7 +6,7 @@
 
 | Problems solved | Tier | DIFF score | Day streak | Last active |
 |-- |-- |-- |-- |--|
-| **8** | **Systems Operator** | **3470** | **🔥 3** | 2026-12-24 |
+| **9** | **Systems Operator** | **3780** | **🔥 3** | 2026-12-27 |
 
 ## 🗂️ Solutions
 
