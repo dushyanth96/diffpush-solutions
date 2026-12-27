@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalSolved": 9,
-    "diffScore": 3780,
+    "totalSolved": 10,
+    "diffScore": 4140,
     "currentStreak": 3,
     "lastActiveDate": "2026-12-27"
   },
@@ -50,8 +50,14 @@
       "runtimeMs": 3
     },
     "linear-search": {
-      "solvedAt": 1798374390466,
-      "runtimeMs": 2
+      "solvedAt": 1798374386938,
+      "runtimeMs": 2,
+      "time": "O(n)",
+      "space": "O(1)"
+    },
+    "union-of-2-sorted-arrays": {
+      "solvedAt": 1798374500185,
+      "runtimeMs": 3
     }
   },
   "starredIds": [],
@@ -60,7 +66,8 @@
     "linear-search",
     "move-0-s-to-end",
     "remove-duplicates-from-sorted-array",
-    "rotate-array-left-by-1place"
+    "rotate-array-left-by-1place",
+    "union-of-2-sorted-arrays"
   ],
   "boxState": {},
   "achievements": [],
