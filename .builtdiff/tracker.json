@@ -1,9 +1,9 @@
 {
   "stats": {
-    "totalSolved": 10,
-    "diffScore": 4140,
-    "currentStreak": 3,
-    "lastActiveDate": "2026-12-27"
+    "totalSolved": 11,
+    "diffScore": 4480,
+    "currentStreak": 4,
+    "lastActiveDate": "2026-12-28"
   },
   "solvedMap": {
     "largest-element-in-array": {
@@ -56,14 +56,21 @@
       "space": "O(1)"
     },
     "union-of-2-sorted-arrays": {
-      "solvedAt": 1798374500185,
-      "runtimeMs": 3
+      "solvedAt": 1798374496433,
+      "runtimeMs": 3,
+      "time": "O(n + m)",
+      "space": "O(1) auxiliary (excluding the output)"
+    },
+    "max-consecutive-1-s": {
+      "solvedAt": 1798470660924,
+      "runtimeMs": 2
     }
   },
   "starredIds": [],
   "reviewQueue": [
     "find-x-in-sorted-array",
     "linear-search",
+    "max-consecutive-1-s",
     "move-0-s-to-end",
     "remove-duplicates-from-sorted-array",
     "rotate-array-left-by-1place",
